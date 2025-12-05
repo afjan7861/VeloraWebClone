@@ -1,0 +1,38 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.navbar-brand>img{
+    height: 60px;
+    width: 176px;
+}
+
+.nav-item{
+    font-size: 1.5rem;
+    font-weight: 600;
+    padding-left: 1.5rem;
+}
+
+.nav-icons{
+    font-size: 2rem;
+}
+
+
+.header-section{
+    height: 4rem;
+    width: 100%;
+    background-color: black;
+}
+
+.header-section>p{
+    text-align: center;
+    font-size: 1.3rem;
+    color: white;
+    padding-top: 1rem;
+}
+
+.container-data>h1{
+    text-align: center;
+}
